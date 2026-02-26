@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(claude-developer-platform)",
+      "Bash(npm install:*)",
+      "Bash(which node || brew list node 2>/dev/null | head -5 || ls /usr/local/bin/node /opt/homebrew/bin/node 2>/dev/null)",
+      "Bash(head:*)",
+      "Bash(echo npm not found in standard locations:*)",
+      "Bash(/opt/homebrew/bin/node:*)",
+      "Bash(export:*)",
+      "Bash(tail:*)",
+      "Bash(export PATH=\"/opt/homebrew/bin:/usr/bin:/bin:$PATH\" && gh auth status 2>&1)"
+    ]
+  }
+}
